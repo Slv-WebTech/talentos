@@ -1,5 +1,9 @@
 # Changelog
 
+### 2026-12-21 — Node.js security update
+- Dependencies: `multer` 2.5.0, `express` 4.22.3 (with patched `qs`, `proxy-addr`, `body-parser`, `semver`); `react-router-dom` 6 → 7, `vite` 5 → 6, `vitest` 2 → 4. `npm audit` reports 0 in `client/` and `server/`.
+- Node: `engines` requires 22.24.0+, 24.24.0+ or 26.15.1+; added `.nvmrc` (22.24.0); CI uses `check-latest` so it never runs an older cached 22.x.
+
 ### 2026-08-14 — Documentation baseline created
 No application code yet. Established `/docs` per the project's standing development protocol before any implementation begins:
 - `PROJECT_CONTEXT.md`, `PROJECT_PLAN.md`, `ARCHITECTURE.md`, `DECISIONS.md`, `PROJECT_STYLE.md`, `FEATURES.md`, `IMPLEMENTED_FEATURES.md`, `FUTURE_FEATURES.md`, `SITE_MAP.md`, `PROJECT_SCORE.md`, `TECHNICAL_DEBT.md`, `TESTING.md`, `DEPLOYMENT.md`, `DEV_CONTEXT.md`, `INTERVIEW_GUIDE.md`, `README.md`.

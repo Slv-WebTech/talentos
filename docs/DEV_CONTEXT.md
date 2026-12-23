@@ -50,4 +50,4 @@ Admin account: `ADMIN_EMAIL=… ADMIN_PASSWORD=… npm run create-admin` (in `se
 - Files saved from some tools may have mixed line endings; Git normalises them (`LF will be replaced by CRLF` warnings are harmless).
 
 ## Environment Requirements
-Node 20+ (tested on 24), Python 3.11+ (tested on 3.14), PostgreSQL 14+ (tested on 17; CI uses 16). `server/.env` holds real values and is git-ignored; copy `server/.env.example`.
+Node 22.24.0+, 24.24.0+ or 26.15.1+ (see `.nvmrc`), Python 3.11+ (tested on 3.14), PostgreSQL 14+ (tested on 17; CI uses 16). `server/.env` holds real values and is git-ignored; copy `server/.env.example`.

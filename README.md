@@ -84,7 +84,7 @@ The browser never talks to the AI service: every call is proxied by the authenti
 
 ## 🚀 Quick start
 
-**Requirements:** Node 20+ (22 recommended), Python 3.11+, PostgreSQL 14+ (or Docker), optional Cloudinary account for resume uploads.
+**Requirements:** Node 22.24.0+ or 24.24.0+ (22 recommended, see `.nvmrc`), Python 3.11+, PostgreSQL 14+ (or Docker), optional Cloudinary account for resume uploads.
 
 ```bash
 # 1. Database (optional: Docker)
